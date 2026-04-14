@@ -1,0 +1,21 @@
+{
+  "name": "claw-tunnel",
+  "version": "0.1.0",
+  "description": "Local proxy that accepts OpenAI-compatible requests and forwards them to Claude",
+  "type": "module",
+  "bin": {
+    "claw-tunnel": "./bin/claw-tunnel.mjs"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": ">=20",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3"
+  }
+}
